@@ -5,7 +5,7 @@ import './search.css';
 export default function Search({updateInfo}){
     let [city, setCity]= useState("");
     const API_URL = "https://api.openweathermap.org/data/2.5/weather";
-    const API_KEY ="f25d9ea8aacdf6559e078a95621fd9fd";
+    const API_KEY = import.meta.env.VITE_WEATHER_API_KEY;
 
     let  getWeatherInfo = async()=>{
         let response = await fetch(`${API_URL}?q=${city}&appid=${API_KEY}&units=metric`);
