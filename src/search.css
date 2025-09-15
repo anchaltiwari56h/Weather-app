@@ -1,0 +1,100 @@
+body{
+  background-color: rgba(0, 0, 0, 0.958);
+ background-image: url(bg3.jpg);
+   height: 100vh;
+  background-size: cover;
+  background-repeat: repeat-x;
+
+  color: rgba(189, 197, 239, 0.968);
+   
+}
+ .Main{
+   display: inline-flex;
+    }
+.head{
+   margin: 0;
+   font-size: 1.5rem;
+   text-shadow: 3px 3px 10px rgba(113, 26, 156, 0.901);
+    
+}
+.search{
+    font-size: 1.5rem;
+    margin-left: 200px;
+    margin-top: 20px;
+    background-color: rgba(52, 51, 51, 0.816);
+    padding: 10px;
+    border-radius: 25px;
+    box-shadow: 2px 2px 4px rgba(128, 128, 128, 0.445);
+    border: 2px solid rgba(128, 128, 128, 0.63);
+    width: 30em;
+    
+    
+}
+
+
+input{
+    font-size: 1rem;
+    margin-left: 10px ;
+    padding: 5px;
+    font-family:  cursive;
+     background: transparent;
+    color: rgb(210, 200, 200);
+    border-radius: 10px;
+    border: 2px solid rgb(39, 38, 38);
+    
+}
+
+button{
+   margin-left: 12px;
+    padding: 5px;
+    font-size: 1.5rem;
+    padding-left: 2rem;
+    padding-right: 2rem;
+    border-radius: 1rem;
+    background-color: rgb(25, 19, 31);
+    color: rgb(145, 146, 214);
+    border: 1px solid rgb(14, 14, 14);
+}
+button:hover{
+    border: 2px solid rgb(80, 82, 152);
+    box-shadow: 1px 1px 4px rgb(80, 82, 152);
+}
+input:hover{
+    border: 2px solid rgb(44, 43, 43);
+}
+@media (max-width:600px){
+    .search{
+         background-color: transparent;
+         border: none;
+         font-size: 15px; 
+         margin-left: 4em;
+         box-shadow: none;
+        
+        }
+    .search:hover{
+        border: none;
+        box-shadow: none;
+   }
+   input{
+    margin-top: 5px;
+    font-size: 0.8rem;
+    margin-left: 2px ;
+    padding: 2px;
+    border: 1px solid rgb(39, 38, 38);
+ }
+    button{
+    margin-left: 3px;
+    padding: 1px;
+    font-size: 1em;
+    padding-left: 1em;
+    padding-right: 1em;
+    border-radius: 1em;
+    background-color: rgb(25, 19, 31);
+    color: rgb(145, 146, 214);
+    border: 1px solid rgb(14, 14, 14);
+    margin-top: 5px;
+}
+h2{
+     font-size: 1.6rem;}
+
+}
